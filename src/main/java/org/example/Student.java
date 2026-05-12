@@ -4,7 +4,10 @@ package org.example;
 // click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
 
 public class Student{
+    String name;
     public static void main(String[] args) {
-
+    Student student = new Student();
+    String name = student.name;
+        System.out.println(name);
     }
 }
